@@ -1,0 +1,2 @@
+function enchantcraft:item/charged_wand/tick
+function enchantcraft:item/fragile_wand/tick

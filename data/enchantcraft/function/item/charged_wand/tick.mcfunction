@@ -1,0 +1,1 @@
+execute as @a[nbt={SelectedItem:{id:"minecraft:amethyst_shard",components:{"minecraft:custom_data":{enchantcraft:{id:"charged_wand"}}}}}] store result score @s fragile_wand_damage run data get entity @s SelectedItem.components."minecraft:damage"

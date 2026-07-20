@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "§b§lEnchantcraft §rv0.1 §6by ZhuinZ",
+		"pack_format": 107,
+        "supported_formats": [48, 107],
+		"min_format": 48,
+        "max_format": [107, 1]
+    }
+}

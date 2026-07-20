@@ -1,0 +1,3 @@
+execute unless block ~ ~ ~ enchanting_table positioned ^ ^ ^0.5 if entity @s[distance=..7] run return run function enchantcraft:block/enchanting_table/activate
+execute unless block ~ ~ ~ enchanting_table run return fail
+execute align xyz positioned ~0.5 ~0.5 ~0.5 run summon interaction ~ ~0.25 ~ {height:1.25,width:1,response:true,data:{enchantcraft:{id:2,annotation:"another slot of an enchanting table."}}}

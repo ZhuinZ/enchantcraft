@@ -1,0 +1,1 @@
+scoreboard objectives add fragile_wand_damage dummy

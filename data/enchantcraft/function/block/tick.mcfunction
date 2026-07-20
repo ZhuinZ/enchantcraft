@@ -1,0 +1,1 @@
+function enchantcraft:block/enchanting_table/tick

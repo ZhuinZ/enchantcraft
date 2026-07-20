@@ -1,0 +1,7 @@
+gamerule max_block_modifications 2147483647
+gamerule max_command_forks 2147483647
+gamerule max_command_sequence_length 2147483647
+
+function enchantcraft:cons_and_vars/load
+function enchantcraft:detect/load
+function enchantcraft:item/load

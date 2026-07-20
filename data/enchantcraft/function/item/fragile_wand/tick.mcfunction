@@ -1,0 +1,4 @@
+execute as @a[nbt={SelectedItem:{id:"minecraft:amethyst_shard",components:{"minecraft:custom_data":{enchantcraft:{id:"fragile_wand"}}}}}] store result score @s fragile_wand_damage run data get entity @s SelectedItem.components."minecraft:damage"
+execute as @a[scores={used_amethyst_shard=1..},nbt={SelectedItem:{id:"minecraft:amethyst_shard",components:{"minecraft:custom_data":{enchantcraft:{id:"amethyst_shard",charged:true}}}}}] run scoreboard players add @s fragile_wand_damage 61
+execute as @a[nbt={SelectedItem:{id:"minecraft:amethyst_shard",components:{"minecraft:custom_data":{enchantcraft:{id:"fragile_wand"}}}}}] unless score @s fragile_wand_damage matches 0.. run scoreboard players set @s fragile_wand_damage 0
+execute as @a[scores={used_amethyst_shard=1..},nbt={SelectedItem:{id:"minecraft:amethyst_shard",components:{"minecraft:custom_data":{enchantcraft:{id:"amethyst_shard"}}}}}] run function enchantcraft:item/fragile_wand/inductive_damage

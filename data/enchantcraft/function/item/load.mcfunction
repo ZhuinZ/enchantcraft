@@ -1,0 +1,1 @@
+function enchantcraft:item/fragile_wand/load

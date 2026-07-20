@@ -1,0 +1,29 @@
+{
+    "type": "crafting_shaped",
+    "category": "misc",
+    "key": {
+        "A": "book",
+        "B": "amethyst_block"
+    },
+    "pattern": [
+        "AAA",
+        "ABA",
+        "AAA"
+    ],
+    "result": {
+        "id": "book",
+        "components": {
+            "custom_data": {
+                "enchantcraft": {
+                    "id": "magic_book"
+                }
+            },
+            "item_name": {"translate": "item.enchantcraft.magic_book"},
+            "rarity": "uncommon",
+            "enchantable": {
+                "value": 50
+            },
+            "item_model": "enchantcraft:magic_book"
+        }
+    }
+}

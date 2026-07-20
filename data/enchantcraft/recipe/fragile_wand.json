@@ -1,0 +1,105 @@
+{
+    "type": "crafting_shaped",
+    "category": "equipment",
+    "key": {
+        "A": "amethyst_shard",
+        "B": "echo_shard"
+    },
+    "pattern": [
+        "  B",
+        " A ",
+        "A  "
+    ],
+    "result": {
+        "id": "amethyst_shard",
+        "components": {
+            "custom_data": {
+                "enchantcraft": {
+                    "id": "fragile_wand"
+                }
+            },
+            "item_name": {"translate": "item.enchantcraft.fragile_wand"},
+            "rarity": "uncommon",
+            "max_damage": 100,
+            "damage": 0,
+            "repairable": {
+                "items": "amethyst_shard"
+            },
+            "max_stack_size": 1,
+            "break_sound": {
+                "sound_id": "block.amethyst_block.break"
+            },
+            "attack_range": {
+                "max_reach": 5,
+                "max_creative_reach": 7
+            },
+            "use_cooldown": {
+                "seconds": 3
+            },
+            "use_effects": {
+                "can_sprint": false,
+                "interact_vibrations": true,
+                "speed_multiplier": 0.2
+            },
+            "use_remainder": {
+                "id": "amethyst_shard",
+                "components": {
+                    "custom_data": {
+                        "enchantcraft": {
+                            "id": "amethyst_shard",
+                            "charged": false
+                        }
+                    }
+                }
+            },
+            "damage_type": "indirect_magic",
+            "attribute_modifiers": [
+                {
+                    "type": "attack_damage",
+                    "amount": 1,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "id": "enchantcraft:fragile_wand"
+                },
+                {
+                    "type": "attack_speed",
+                    "amount": -3,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "id": "enchantcraft:fragile_wand"
+                }
+            ],
+            "consumable": {
+                "animation": "trident",
+                "consume_seconds": 1,
+                "has_consume_particles": true,
+                "on_consume_effects": [
+                    {
+                        "type": "play_sound",
+                        "sound": "block.enchantment_table.use"
+                    },
+                    {
+                        "type": "apply_effects",
+                        "effects": [
+                            {
+                                "id": "regeneration",
+                                "amplifier": 2,
+                                "duration": 20
+                            },
+                            {
+                                "id": "saturation",
+                                "amplifier": 2,
+                                "duration": 20
+                            }
+                        ]
+                    }
+                ],
+                "sound": "block.amethyst_block.break"
+            },
+            "weapon": {
+                "item_damage_per_attack": 1
+            },
+            "item_model": "enchantcraft:fragile_wand"
+        }
+    }
+}

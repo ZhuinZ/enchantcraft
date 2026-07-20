@@ -1,0 +1,2 @@
+$summon item ~ ~ ~ {data:{enchantcraft:{id:3,annotation:"display the item in the other slot of an enchanting table."}},NoGravity:true,Age:-32768,PickupDelay:32767,Health:32767,Item:$(SelectedItem)}
+item replace entity @s weapon.mainhand with air

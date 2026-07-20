@@ -1,0 +1,2 @@
+execute at @n[nbt={data:{enchantcraft:{id:3}}},distance=..0.5] run return run function enchantcraft:block/enchanting_table/drop with entity @n[nbt={data:{enchantcraft:{id:3}}}]
+execute on target run function enchantcraft:block/enchanting_table/place with entity @s

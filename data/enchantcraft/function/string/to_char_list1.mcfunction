@@ -1,0 +1,2 @@
+$data modify storage enchantcraft:var to_char_list.output append string storage enchantcraft:var to_char_list.target $(start) $(end)
+data modify storage enchantcraft:var to_char_list.last set from storage enchantcraft:var to_char_list.output[-1]
