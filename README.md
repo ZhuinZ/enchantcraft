@@ -1,6 +1,8 @@
 Enchantcraft is a vanilla-friendly data pack for Minecraft: Java Edition 26.1 and later that gives amethyst and lightning rods more uses and introduces new ways to manipulate enchantments. It allows players to disenchant items, split enchanted books, charge magical wands, and reset an item's prior work penalty—even when the item would normally be too expensive to modify in an anvil.
 
-To report a bug, go to the `Issues` tab and click `New issue`. Make sure to include:
+**To install this pack, use the same ZIP file as both a data pack and a resource pack**. Place one copy in your world’s `datapacks` folder, then either place another copy in Minecraft’s global `resourcepacks` folder and enable it in the Resource Packs menu, or rename it to `resources.zip` and place it in the world’s `resourcepacks` folder. Do not extract the ZIP file.
+
+**To report a bug**, go to the `Issues` tab and click `New issue`. Make sure to include:
 
 * The Enchantcraft version
 * The Minecraft version
@@ -18,7 +20,7 @@ To report a bug, go to the `Issues` tab and click `New issue`. Make sure to incl
 * **Fragile and Charged Wands** — Amethyst-based magical tools used to perform Enchantcraft's advanced enchanting operations.
 * **Brimfully Enchanted** — A treasure enchantment that repairs amethyst-based wands in a manner similar to Mending.
 
-For complete recipes, requirements, effects, and failure conditions, see [INSTRUCTIONS.md](INSTRUCTIONS.md).
+For complete recipes, requirements, effects, and failure conditions, see INSTRUCTIONS.md.
 
 ## Contributing Translations
 
@@ -47,7 +49,7 @@ By submitting a translation, you agree to license your contribution under the GN
 
 ## License and Credits
 
-Enchantcraft is free software licensed under the [GNU General Public License version 3](LICENSE) only (`GPL-3.0-only`).
+Enchantcraft is free software licensed under the GNU General Public License version 3 only (`GPL-3.0-only`).
 
 Copyright © 2026 Enchantcraft contributors.
 
